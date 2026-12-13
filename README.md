@@ -95,6 +95,11 @@ Select your original decrypted Japanese DLC CIA in the dedicated DLC field, choo
 
 **Ziegfried completed the game on a physical New Nintendo 3DS and reached the normal ending.** Jonan6923 tested the opposite route branches and aimed for the secret ending.
 
+**Route choices (contains spoilers):**
+
+- **Ziegfried** chose **Go to the Moon**, **ELS**, **Rescue Kio**, and **Accept Yuki pendant**, and reached the normal ending on a New Nintendo 3DS.
+- **Jonan6923** chose the opposite branches and aimed for the secret ending.
+
 ### Emulator and resource checks
 
 - **Chapter 36 event:** reproduced the original-game softlock and used the existing suspend save in Azahar to verify that **Continue** could advance past Boehm's dialogue to Intermission after the fix.
@@ -104,14 +109,6 @@ Select your original decrypted Japanese DLC CIA in the dedicated DLC field, choo
 - **Patcher:** tested six combinations of language and soundtrack input (original music, a loose BCSTM and a ZIP per language). An original track used as a replacement control rebuilt to the same English CXI as the original-music run in testing. Custom vocal recordings still need listening tests across tracks.
 
 Thanks to **Ziegfried** and **Jonan6923** for testing and reporting issues across opposite route choices.
-
-<details>
-<summary>Route choices and coverage (contains route spoilers)</summary>
-
-- **Ziegfried** chose **Go to the Moon**, **ELS**, and **Rescue Kio**, and reached the normal ending on a New Nintendo 3DS.
-- **Jonan6923** chose the opposite branches and aimed for the secret ending.
-
-</details>
 
 ## Known limitations and bug reports
 
