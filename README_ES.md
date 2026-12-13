@@ -95,6 +95,11 @@ Selecciona el CIA japonés original y descifrado en el campo del DLC, elige el i
 
 **Ziegfried completó el juego en una New Nintendo 3DS física y obtuvo el final normal.** Jonan6923 probó las ramas opuestas y apuntó al final secreto.
 
+**Decisiones de ruta (contiene spoilers):**
+
+- **Ziegfried** eligió **Go to the Moon**, **ELS**, **Rescue Kio** y **Accept Yuki pendant**, y obtuvo el final normal en una New Nintendo 3DS.
+- **Jonan6923** tomó las ramas opuestas y apuntó al final secreto.
+
 ### Pruebas en emulador y en recursos
 
 - **Evento del capítulo 36.** Se reprodujo el bloqueo del juego japonés y se usó el guardado de combate existente en Azahar para verificar que **Continue** permite pasar el diálogo de Boehm y llegar a la intermisión con el arreglo aplicado.
@@ -104,14 +109,6 @@ Selecciona el CIA japonés original y descifrado en el campo del DLC, elige el i
 - **Parcheador.** Se probaron seis combinaciones de idioma y audio (música original, BCSTM suelto y ZIP por idioma). En la prueba en inglés, usar una pista original como reemplazo de control generó la misma CXI que el modo de música original. Falta hacer pruebas de audio con distintas grabaciones vocales.
 
 Gracias a **Ziegfried** y **Jonan6923** por probar y reportar errores en rutas opuestas.
-
-<details>
-<summary>Decisiones y cobertura (contiene detalles de las rutas)</summary>
-
-- **Ziegfried** eligió **Go to the Moon**, **ELS** y **Rescue Kio**, y obtuvo el final normal en una New Nintendo 3DS.
-- **Jonan6923** tomó las ramas opuestas y apuntó al final secreto.
-
-</details>
 
 ## Limitaciones conocidas y reportes
 
