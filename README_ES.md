@@ -4,6 +4,8 @@
 
 Traducción fan gratuita y no oficial de **Super Robot Wars BX** para Nintendo 3DS, presentada por **Gyasuke**.
 
+**IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
+
 **Versión:** 0.9.0  
 **Lanzamiento:** versión inicial; mantenimiento en curso  
 **Edición compatible:** Lanzamiento japonés original para Nintendo 3DS  
