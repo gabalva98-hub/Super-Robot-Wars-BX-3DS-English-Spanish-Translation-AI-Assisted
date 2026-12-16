@@ -1,5 +1,7 @@
 # Super Robot Wars BX — Traducción fan al inglés y al español latinoamericano
 
+[Publicación 0.9.0-DLC4](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/tag/0.9.0-DLC4) · [Estado de todos los proyectos](https://github.com/gabalva98-hub/My-projects-status)
+
 [Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip)
 
 DLC4 admite diferencias en los metadatos de copias descifradas, verifica los recursos internos y corrige el delta de combate en español de la prueba DLC3. Usa el DLC japonés completo con sus 62 contenidos.
@@ -11,7 +13,7 @@ Traducción fan gratuita y no oficial de **Super Robot Wars BX** para Nintendo 3
 **IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
 
 **Versión:** 0.9.0  
-**Lanzamiento:** versión inicial; mantenimiento en curso  
+**Lanzamiento:** 0.9.0-DLC4 · Parcheador actualizado con soporte experimental para el DLC  
 **Edición compatible:** Lanzamiento japonés original para Nintendo 3DS  
 **Traducción del juego:** Inglés o español latinoamericano (historia y diálogos de combate)  
 **Interfaz del juego:** Inglés en ambas ediciones  
