@@ -1,0 +1,22 @@
+name: Publish 0.9.0-DLC4
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-0.9.0-DLC4.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish the patcher
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp downloads/SRWBX_0.9.0_DLC4_TEST.zip .
+          echo "f6bec5441a712ad636c1061f3c108cb11d8710eec6a8f253fd2312608a003ec8  SRWBX_0.9.0_DLC4_TEST.zip" | sha256sum -c -
+          unzip -t SRWBX_0.9.0_DLC4_TEST.zip
+          gh release create 0.9.0-DLC4 SRWBX_0.9.0_DLC4_TEST.zip --target "$GITHUB_SHA" --title "BX 0.9.0 DLC4" --notes "BX 0.9.0 DLC4 — Improved DLC compatibility and verified Spanish battle data / Mejoras de compatibilidad del DLC y datos de combate en español verificados. EN / ES. See README for instructions. Consulta el README para ver las instrucciones." --latest

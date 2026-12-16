@@ -1,5 +1,9 @@
 # Super Robot Wars BX — English & Latin American Spanish Fan Translation
 
+[Download SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/raw/refs/heads/main/downloads/SRWBX_0.9.0_DLC4_TEST.zip)
+
+DLC4 accepts variations in decrypted metadata, verifies internal resources and fixes the Spanish battle delta from the DLC3 test. Use the complete Japanese DLC with all 62 contents.
+
 **English** | [Español (Latinoamérica)](README_ES.md)
 
 An unofficial, free fan translation of **Super Robot Wars BX** for Nintendo 3DS, presented by **Gyasuke**.
@@ -13,7 +17,7 @@ An unofficial, free fan translation of **Super Robot Wars BX** for Nintendo 3DS,
 **In-game interface:** English in both editions  
 **Patcher interface:** English or Spanish, independent of the game language.
 
-One offline HTML patcher provides English and Latin American Spanish editions. Both use the English in-game interface. The patcher interface has its own language selector. The ZIP in [Releases](../../releases) contains only the HTML patcher. The documentation is available in this repository. Supply your own game dump and any custom music.
+One offline HTML patcher provides English and Latin American Spanish editions. Both use the English in-game interface. The patcher interface has its own language selector. The ZIP in [Download SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/raw/refs/heads/main/downloads/SRWBX_0.9.0_DLC4_TEST.zip) contains only the HTML patcher. The documentation is available in this repository. Supply your own game dump and any custom music.
 
 **AI-assisted project:** AI was used in translation, editorial and terminology review, ROM hacking, and tool development. Community testing and feedback helped identify and correct issues.
 
@@ -42,7 +46,7 @@ Both editions share English system text and controls. The graphics work covers t
 
 ## Installation
 
-1. Back up your game dump and saves. Download `SRWBX_0.9.0_Patcher_EN_ES.zip` from [Releases](../../releases), extract it and open `SRWBX_0.9.0_Patcher_EN_ES.html` in a compatible browser.
+1. Back up your game dump and saves. Download `SRWBX_0.9.0_DLC4_TEST.zip` from [Download SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/raw/refs/heads/main/downloads/SRWBX_0.9.0_DLC4_TEST.zip), extract it and open `SRWBX_0.9.0_DLC4_TEST.html` in a compatible browser.
 2. Select your clean, decrypted Japanese base game in `.cia`, `.cxi`, `.cci`, or `.3ds` format. Use **Check files** to verify the source.
 3. Choose the translation language and soundtrack. **Original music** is the default.
 4. Choose **Rebuild translated game** to export the game. Open a supported image in Azahar or use the appropriate installation method for your system. On desktop, use a Chromium browser with File System Access. On Android, use a compatible browser with OPFS and space for the temporary and final copies.
