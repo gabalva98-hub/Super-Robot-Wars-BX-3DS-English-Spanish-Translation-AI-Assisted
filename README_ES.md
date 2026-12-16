@@ -1,6 +1,6 @@
 # Super Robot Wars BX — Traducción fan al inglés y al español latinoamericano
 
-[Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/raw/refs/heads/main/downloads/SRWBX_0.9.0_DLC4_TEST.zip)
+[Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip)
 
 DLC4 admite diferencias en los metadatos de copias descifradas, verifica los recursos internos y corrige el delta de combate en español de la prueba DLC3. Usa el DLC japonés completo con sus 62 contenidos.
 
@@ -17,7 +17,7 @@ Traducción fan gratuita y no oficial de **Super Robot Wars BX** para Nintendo 3
 **Interfaz del juego:** Inglés en ambas ediciones  
 **Interfaz del parcheador:** Inglés o español, con selección independiente.
 
-Un solo parcheador HTML sin conexión ofrece las ediciones en inglés y español latinoamericano. Ambas usan la interfaz del juego en inglés. El parcheador tiene su propio selector de idioma. El ZIP de [Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/raw/refs/heads/main/downloads/SRWBX_0.9.0_DLC4_TEST.zip) contiene únicamente el parcheador HTML. La documentación está disponible en este repositorio. Usa tu propia copia del juego y los archivos de música que quieras agregar.
+Un solo parcheador HTML sin conexión ofrece las ediciones en inglés y español latinoamericano. Ambas usan la interfaz del juego en inglés. El parcheador tiene su propio selector de idioma. El ZIP de [Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip) contiene únicamente el parcheador HTML. La documentación está disponible en este repositorio. Usa tu propia copia del juego y los archivos de música que quieras agregar.
 
 **Proyecto con asistencia de IA:** Se usó IA en la traducción, la revisión editorial y terminológica, las modificaciones del juego y el desarrollo de herramientas. Las pruebas y los reportes de la comunidad ayudaron a detectar y corregir errores.
 
@@ -46,7 +46,7 @@ Ambas ediciones comparten los controles y textos de sistema en inglés. El traba
 
 ## Instalación
 
-1. Haz una copia de respaldo del juego y de tus partidas. Descarga `SRWBX_0.9.0_DLC4_TEST.zip` desde [Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/raw/refs/heads/main/downloads/SRWBX_0.9.0_DLC4_TEST.zip), extráelo y abre `SRWBX_0.9.0_DLC4_TEST.html` en un navegador compatible.
+1. Haz una copia de respaldo del juego y de tus partidas. Descarga `SRWBX_0.9.0_DLC4_TEST.zip` desde [Descargar SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip), extráelo y abre `SRWBX_0.9.0_DLC4_TEST.html` en un navegador compatible.
 2. Selecciona el juego base japonés limpio y descifrado en formato `.cia`, `.cxi`, `.cci` o `.3ds`. Usa **Comprobar archivos** para verificarlo.
 3. Elige el idioma de la traducción y la banda sonora. **Música original** viene seleccionada por defecto.
 4. Elige **Reconstruir juego traducido** para exportar el juego. Abre una imagen compatible en Azahar o utiliza el método de instalación de tu sistema. En PC, usa un navegador Chromium compatible con File System Access. En Android, usa un navegador compatible con OPFS y deja espacio para la copia temporal y la final.
