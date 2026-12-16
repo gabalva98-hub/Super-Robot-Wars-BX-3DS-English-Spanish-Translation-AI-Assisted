@@ -25,6 +25,8 @@ Un solo parcheador HTML sin conexión ofrece las ediciones en inglés y español
 
 **IMPORTANTE: usa únicamente el juego base japonés original, limpio y descifrado, sin actualizaciones oficiales. No uses un CIA de actualización como entrada ni instales una actualización oficial sobre la traducción. El DLC opcional se selecciona por separado; la compatibilidad con actualizaciones oficiales no se ha verificado.**
 
+**Nota sobre las fuentes:** Los defectos de visualización de las fuentes que a veces se observan en emuladores de 3DS se deben al renderizado del emulador, no al parche de traducción. En una Nintendo 3DS real, las fuentes se muestran correctamente en las pantallas probadas.
+
 ## Qué incluye
 
 - Diálogos de historia y combate en inglés y español latinoamericano. Ambas ediciones comparten los menús, comandos y textos de sistema en inglés.

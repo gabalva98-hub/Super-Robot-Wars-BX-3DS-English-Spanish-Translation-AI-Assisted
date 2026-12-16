@@ -25,6 +25,8 @@ One offline HTML patcher provides English and Latin American Spanish editions. B
 
 **IMPORTANT: Use only the clean, decrypted original Japanese base game, without official game updates. Do not use an update CIA as the game input or install an official game update over the translation. The optional DLC is a separate input; compatibility with official game updates has not been verified.**
 
+**Font rendering note:** The font rendering artifacts sometimes visible in 3DS emulators are caused by the emulator's rendering, not by the translation patch. On real Nintendo 3DS hardware, the fonts display correctly in the tested screens.
+
 ## What's included
 
 - English and Latin American Spanish story and battle dialogue, with the English menus, commands and system text shared by both editions.
