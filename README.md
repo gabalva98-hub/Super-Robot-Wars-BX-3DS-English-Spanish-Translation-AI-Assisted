@@ -29,6 +29,14 @@ One offline HTML patcher provides English and Latin American Spanish editions. B
 
 ## Screenshots
 
+### Azahar emulator
+
+Screenshots of version 0.9.0 (DLC4 patcher) running in Azahar 2126.2 at native 400 × 240 resolution. The same prologue dialogue is shown in both languages; font rendering details may differ from real hardware.
+
+| Title screen | English story | Latin American Spanish story |
+| --- | --- | --- |
+| ![Title screen](screenshots/title.png) | ![English story dialogue](screenshots/story-en.png) | ![Spanish story dialogue](screenshots/story-es.png) |
+
 ### Real Nintendo 3DS hardware
 
 Screenshots provided from a physical console, showing Latin American Spanish dialogue and the English interface.

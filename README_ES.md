@@ -29,6 +29,14 @@ Un solo parcheador HTML sin conexión ofrece las ediciones en inglés y español
 
 ## Capturas de pantalla
 
+### Emulador Azahar
+
+Capturas de la versión 0.9.0 (parcheador DLC4) ejecutada en Azahar 2126.2, a la resolución nativa de 400 × 240. Se muestra el mismo diálogo del prólogo en ambos idiomas; los detalles de renderizado de las fuentes pueden diferir de los de una consola real.
+
+| Pantalla de título | Historia en inglés | Historia en español latinoamericano |
+| --- | --- | --- |
+| ![Pantalla de título](screenshots/title.png) | ![Diálogo en inglés](screenshots/story-en.png) | ![Diálogo en español](screenshots/story-es.png) |
+
 ### Nintendo 3DS real
 
 Capturas proporcionadas desde una consola física, con diálogos en español latinoamericano y la interfaz en inglés.
