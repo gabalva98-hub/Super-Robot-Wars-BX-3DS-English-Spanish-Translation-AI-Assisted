@@ -27,6 +27,16 @@ Un solo parcheador HTML sin conexión ofrece las ediciones en inglés y español
 
 **Nota sobre las fuentes:** Los defectos de visualización de las fuentes que a veces se observan en emuladores de 3DS se deben al renderizado del emulador, no al parche de traducción. En una Nintendo 3DS real, las fuentes se muestran correctamente en las pantallas probadas.
 
+## Capturas de pantalla
+
+### Nintendo 3DS real
+
+Capturas proporcionadas desde una consola física, con diálogos en español latinoamericano y la interfaz en inglés.
+
+| Estadísticas de unidad | Diálogo de historia | Diálogo de combate |
+| --- | --- | --- |
+| ![Estadísticas de unidad en hardware real](screenshots/hardware-unit-stats.webp) | ![Diálogo de historia en hardware real](screenshots/hardware-story-es.webp) | ![Diálogo de combate en hardware real](screenshots/hardware-battle-es.webp) |
+
 ## Qué incluye
 
 - Diálogos de historia y combate en inglés y español latinoamericano. Ambas ediciones comparten los menús, comandos y textos de sistema en inglés.

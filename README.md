@@ -27,6 +27,16 @@ One offline HTML patcher provides English and Latin American Spanish editions. B
 
 **Font rendering note:** The font rendering artifacts sometimes visible in 3DS emulators are caused by the emulator's rendering, not by the translation patch. On real Nintendo 3DS hardware, the fonts display correctly in the tested screens.
 
+## Screenshots
+
+### Real Nintendo 3DS hardware
+
+Screenshots provided from a physical console, showing Latin American Spanish dialogue and the English interface.
+
+| Unit stats | Story dialogue | Battle dialogue |
+| --- | --- | --- |
+| ![Unit stats on real hardware](screenshots/hardware-unit-stats.webp) | ![Story dialogue on real hardware](screenshots/hardware-story-es.webp) | ![Battle dialogue on real hardware](screenshots/hardware-battle-es.webp) |
+
 ## What's included
 
 - English and Latin American Spanish story and battle dialogue, with the English menus, commands and system text shared by both editions.
