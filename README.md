@@ -1,49 +1,23 @@
 # Super Robot Wars BX — English & Latin American Spanish Fan Translation
 
-[Release 0.9.0-DLC4](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/tag/0.9.0-DLC4) · [All project updates](https://github.com/gabalva98-hub/My-projects-status)
-
-[Download SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip)
-
-DLC4 accepts variations in decrypted metadata, verifies internal resources and fixes the Spanish battle delta from the DLC3 test. Use the complete Japanese DLC with all 62 contents.
-
 **English** | [Español (Latinoamérica)](README_ES.md)
 
 An unofficial, free fan translation of **Super Robot Wars BX** for Nintendo 3DS, presented by **Gyasuke**.
 
 **IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
 
-**Version:** 0.9.0  
-**Release:** 0.9.0-DLC4 · Updated patcher with experimental DLC support  
+**Version:** 0.9.1  
+**Release:** Terminology update based on 0.9.0 DLC4  
 **Supported edition:** Original Japanese Nintendo 3DS release  
 **Game translation:** English or Latin American Spanish (story and battle dialogue)  
 **In-game interface:** English in both editions  
 **Patcher interface:** English or Spanish, independent of the game language.
 
-One offline HTML patcher provides English and Latin American Spanish editions. Both use the English in-game interface. The patcher interface has its own language selector. The ZIP in [Download SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip) contains only the HTML patcher. The documentation is available in this repository. Supply your own game dump and any custom music.
+One offline HTML patcher provides English and Latin American Spanish editions. Both use the English in-game interface. The patcher interface has its own language selector. The ZIP in [Releases](../../releases) includes the HTML patcher and bilingual documentation. Supply your own game dump and any custom music.
 
 **AI-assisted project:** AI was used in translation, editorial and terminology review, ROM hacking, and tool development. Community testing and feedback helped identify and correct issues.
 
 **IMPORTANT: Use only the clean, decrypted original Japanese base game, without official game updates. Do not use an update CIA as the game input or install an official game update over the translation. The optional DLC is a separate input; compatibility with official game updates has not been verified.**
-
-**Font rendering note:** The font rendering artifacts sometimes visible in 3DS emulators are caused by the emulator's rendering, not by the translation patch. On real Nintendo 3DS hardware, the fonts display correctly in the tested screens.
-
-## Screenshots
-
-### Azahar emulator
-
-Screenshots of version 0.9.0 (DLC4 patcher) running in Azahar 2126.2 at native 400 × 240 resolution. The same prologue dialogue is shown in both languages; font rendering details may differ from real hardware.
-
-| Title screen | English story | Latin American Spanish story |
-| --- | --- | --- |
-| ![Title screen](screenshots/title.png) | ![English story dialogue](screenshots/story-en.png) | ![Spanish story dialogue](screenshots/story-es.png) |
-
-### Real Nintendo 3DS hardware
-
-Screenshots provided from a physical console, showing Latin American Spanish dialogue and the English interface.
-
-| Unit stats | Story dialogue | Battle dialogue |
-| --- | --- | --- |
-| ![Unit stats on real hardware](screenshots/hardware-unit-stats.webp) | ![Story dialogue on real hardware](screenshots/hardware-story-es.webp) | ![Battle dialogue on real hardware](screenshots/hardware-battle-es.webp) |
 
 ## What's included
 
@@ -52,7 +26,14 @@ Screenshots provided from a physical console, showing Latin American Spanish dia
 - Translated battle indicators, tactical graphics and chapter cards, plus revised locations and route-selection labels.
 - A single offline patcher for both languages, with optional custom battle music and a separate DLC translation.
 
-## What's new in 0.9.0
+## What's new in 0.9.1
+
+- Reviewed consistency between Spirit commands, pilot skills and mecha abilities in text and battle labels, addressing the reported F. Spirit / Fury and Battler / Holy Warrior discrepancies.
+- The V167 review inventoried 223 active labels and 62 distinct graphic labels, and corrected 50 text fields across the EN/ES resources.
+- Retains the cumulative 0.9.0 fixes, the DLC4 patch and optional custom vocal music.
+- V167 received technical resource reconstruction checks. This update still requires in-game visual testing.
+
+### Previous fixes (0.9.0)
 
 - **Original-game bug, Chapter 36.** Fixed an event-script softlock after Boehm speaks near the end of the map. The fix is in the game patch. It was reproduced in the Japanese original and verified in Azahar by resuming the existing suspend save with **Continue** and playing through to Intermission.
 - Corrected the Glitter Falsaber name in the Save and Load summaries and the **A Select** prompt in the PU List.
@@ -68,7 +49,7 @@ Both editions share English system text and controls. The graphics work covers t
 
 ## Installation
 
-1. Back up your game dump and saves. Download `SRWBX_0.9.0_DLC4_TEST.zip` from [Download SRWBX_0.9.0_DLC4_TEST.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/download/0.9.0-DLC4/SRWBX_0.9.0_DLC4_TEST.zip), extract it and open `SRWBX_0.9.0_DLC4_TEST.html` in a compatible browser.
+1. Back up your game dump and saves. Download `SRWBX_0.9.1_GitHub_EN_ES.zip` from [Releases](../../releases), extract it and open `SRWBX_0.9.1_Patcher_EN_ES.html` in a compatible browser.
 2. Select your clean, decrypted Japanese base game in `.cia`, `.cxi`, `.cci`, or `.3ds` format. Use **Check files** to verify the source.
 3. Choose the translation language and soundtrack. **Original music** is the default.
 4. Choose **Rebuild translated game** to export the game. Open a supported image in Azahar or use the appropriate installation method for your system. On desktop, use a Chromium browser with File System Access. On Android, use a compatible browser with OPFS and space for the temporary and final copies.
@@ -92,17 +73,17 @@ Always start from the original decrypted Japanese game. The patch is cumulative.
 | Output | When to use it | What you get |
 | --- | --- | --- |
 | Rebuild translated game | Emulator or a compatible Nintendo 3DS setup, original or custom music | A standalone translated image with the Chapter 31 stack adjustment |
-| Generate Luma / LayeredFS ZIP | Luma3DS with the original soundtrack | A ZIP with `code.ips` and five translated RomFS files under `luma/titles/0004000000127900/` |
+| Generate Luma / LayeredFS ZIP | Luma3DS with the original soundtrack | A ZIP with `code.ips` and translated RomFS resources under `luma/titles/0004000000127900/` |
 | Patch DLC CIA | Translating the separately supplied Japanese DLC | A rebuilt DLC CIA using the selected translation language |
 
 On desktop, Chrome and Edge can write the image incrementally when the file picker is supported. On Android, compatible browsers may use private temporary storage (OPFS). Keep the tab open, leave room for the temporary image and the final download, and remove the temporary copy through the patcher once the downloaded file is saved. Open the extracted HTML in the browser instead of in the ZIP viewer or a file preview.
 
-The rebuilt file uses the input extension and the name `SRWBX_0.9.0_EN` or `SRWBX_0.9.0_ES`. With custom music it adds `_VOCAL`. On Luma3DS, extract the generated ZIP so its `luma` directory merges with the SD root and turn on **Enable game patching**. The LayeredFS ZIP can exceed 300 MB because it includes the translated battle graphics.
+The rebuilt file uses the input extension and the name `SRWBX_0.9.1_EN` or `SRWBX_0.9.1_ES`. With custom music it adds `_VOCAL`. On Luma3DS, extract the generated ZIP so its `luma` directory merges with the SD root and turn on **Enable game patching**. The LayeredFS ZIP can exceed 300 MB because it includes the translated battle graphics.
 
 ## Optional custom music and DLC
 
 - **Vocal music.** Supply your own converted tracks and rebuild the game. See the [bilingual tutorial](VOCAL_MUSIC.md) and the [71-track filename table](BGM_TRACKS.md).
-- **DLC translation (experimental).** Use the dedicated DLC field with your original decrypted Japanese DLC CIA. You can patch it independently of the base game. The patch covers 19 scenarios and bonus messages in EN/ES, plus an English catalog. DLC installation and in-game validation are pending.
+- **DLC translation.** Use the dedicated DLC field with your original decrypted Japanese DLC CIA. You can patch it independently of the base game. The patch covers 19 scenarios and bonus messages in EN/ES, plus an English catalog. The project owner confirmed the DLC4 baseline works; it is retained unchanged in 0.9.1.
 
 ### Preparing music and applying it
 
@@ -115,7 +96,7 @@ The rebuilt file uses the input extension and the name `SRWBX_0.9.0_EN` or `SRWB
 
 ### Patching the DLC separately
 
-Select your original decrypted Japanese DLC CIA in the dedicated DLC field, choose the translation language, patch it and save the resulting CIA. The base game and DLC are separate inputs. The DLC package is separate from a Nintendo game update. The English catalog is shared by both languages, while the scenarios and bonus messages follow the selected language.
+Select your original decrypted Japanese DLC CIA in the dedicated DLC field, choose the translation language, patch it and save the resulting CIA. The base game and DLC are separate inputs. Install the generated CIA separately (`SRWBX_0.9.1_DLC_EN.cia` or `SRWBX_0.9.1_DLC_ES.cia`). The DLC package is not a Nintendo game update. The English catalog is shared by both languages, while the scenarios and bonus messages follow the selected language.
 
 ## Compatibility and testing
 
@@ -141,10 +122,10 @@ Thanks to **Ziegfried** and **Jonan6923** for testing and reporting issues acros
 ## Known limitations and bug reports
 
 - A Chapter 35 test save reproduced a separate load rejection for a newly written slot on both the Japanese game and a translated build. This case is still open. The verified Glitter Falsaber display correction applies to the name on the Save and Load screens.
-- DLC installation and gameplay checks remain pending. The base-game playthrough on New Nintendo 3DS covers Ziegfried's route and setup.
+- The DLC4 method works in the previous public release. Version 0.9.1 retains the same DLC data, but has not yet received a new full hardware or emulator test.
 - During audio troubleshooting, check the exact filename, the BCSTM format and the loop points before rebuilding. The LayeredFS output is available with original music.
 
-The Chapter 31 stack adjustment requires a rebuilt game. The DLC still needs installation and in-game testing. The two reported playthroughs cover opposite branches at the listed decisions. Optional events, battle combinations and hardware configurations may still need testing.
+The Chapter 31 stack adjustment requires a rebuilt game. The two reported playthroughs cover opposite branches at the listed decisions. Optional events, battle combinations and hardware configurations may still need testing.
 
 Include the build, language, chapter and route, platform or emulator version, and whether you used original or custom music. For save or battle issues, mention whether you used **Load** or **Continue**. Share a screenshot and steps to reproduce when available.
 
@@ -156,6 +137,6 @@ Include the build, language, chapter and route, platform or emulator version, an
 
 ## Distribution
 
-This is an unofficial, non-commercial fan translation. All original game content, trademarks and characters belong to their respective owners. The patch is free and may not be sold or placed behind a paywall. The downloadable ZIP contains only the HTML patcher. Documentation is available in this repository. No game, DLC or music files are distributed. Use your own Japanese game dump, DLC and custom music files.
+This is an unofficial, non-commercial fan translation. All original game content, trademarks and characters belong to their respective owners. The patch is free and may not be sold or placed behind a paywall. The downloadable ZIP includes the HTML patcher and bilingual documentation. No game, DLC or music files are distributed. Use your own Japanese game dump, DLC and custom music files.
 
 Thank you for playing **Super Robot Wars BX** in English or Spanish!
